@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Pacman Debug x64",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}\\x64\\Debug\\Allegro_pacman.exe",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}\\Allegro_pacman",
+      "environment": [],
+      "console": "integratedTerminal",
+      "preLaunchTask": "build pacman (Debug x64)"
+    }
+  ]
+}
