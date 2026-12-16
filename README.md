@@ -1,8 +1,14 @@
 # Allegro Pacman
 
-A modified Pac-Man game made as a final hackathon project using C/C++ and Allegro 5.
+A maze game built in C with Allegro 5 for a final hackathon. Collect pellets while four ghosts navigate a grid. Change the chase with timed power-ups, customize the controls and save a local high score.
 
-The game keeps the classic Pac-Man idea: collect all pellets, avoid ghosts, use power-ups, and try to get the highest score. This version adds custom sprites, music, a settings menu, selectable player skins, high scores, and extra power-up mechanics.
+[Build on Windows](#how-to-build-and-run) · [Controls](#default-controls) · [Debug keys](#extra-testing-keys)
+
+## How a ghost picks its next move
+
+1. [`map.c`](Allegro_pacman/Src/map.c) loads the [30 × 36 maze](Allegro_pacman/Assets/coba.txt). Its `shortest_path_direc` function searches the grid with a queue and returns the next direction toward a target.
+2. [`ghost_move_script.c`](Allegro_pacman/Src/ghost_move_script.c) uses that search for different targets, including the player and the ghost cage. It also contains the random movement routine.
+3. [`scene_game.c`](Allegro_pacman/Src/scene_game.c) coordinates gameplay. Press **G** during a run to inspect collision boxes, then compare movement before and after collecting a power pellet.
 
 ## Features
 
